@@ -79,6 +79,31 @@ function App() {
 
         <main className="container">
           <section id="about" className="hero">
+            <aside className="avatar-card">
+              <div className="avatar-frame">
+                <div className="avatar float" aria-hidden="true">
+                  <span>VK</span>
+                </div>
+              </div>
+              <div className="avatar-card-content">
+                <p className="eyebrow">Available for opportunities</p>
+                <h2>Crafting modern products with clarity and care.</h2>
+                <p>
+                  From landing pages to full-stack solutions, I focus on clean interfaces,
+                  responsive design, and dependable implementation.
+                </p>
+
+                <div className="stat-grid">
+                  {quickStats.map((stat) => (
+                    <div key={stat.label} className="mini-stat">
+                      <strong>{stat.value}</strong>
+                      <span>{stat.label}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </aside>
+
             <div className="hero-card">
               <p className="eyebrow">Full-stack developer • Student • Builder</p>
               <h1 className="hero-title">
@@ -108,29 +133,6 @@ function App() {
                 ))}
               </div>
             </div>
-
-            <aside className="avatar-card">
-              <div className="avatar float" aria-hidden="true">
-                <span>VK</span>
-              </div>
-              <div className="avatar-card-content">
-                <p className="eyebrow">Available for opportunities</p>
-                <h2>Crafting modern products with clarity and care.</h2>
-                <p>
-                  From landing pages to full-stack solutions, I focus on clean interfaces,
-                  responsive design, and dependable implementation.
-                </p>
-
-                <div className="stat-grid">
-                  {quickStats.map((stat) => (
-                    <div key={stat.label} className="mini-stat">
-                      <strong>{stat.value}</strong>
-                      <span>{stat.label}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </aside>
           </section>
 
           <section id="skills" className="info-section">
